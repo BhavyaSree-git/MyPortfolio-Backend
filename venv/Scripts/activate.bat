@@ -8,7 +8,7 @@ if defined _OLD_CODEPAGE (
     "%SystemRoot%\System32\chcp.com" 65001 > nul
 )
 
-set VIRTUAL_ENV=C:\Users\bhavy_f053tcg\MyPortfolio\my-portfolio\backend_flask\venv
+set VIRTUAL_ENV=C:\Users\bhavy_f053tcg\MyPortfolio-backend\backend_flask\venv
 
 if not defined PROMPT set PROMPT=$P$G
 
